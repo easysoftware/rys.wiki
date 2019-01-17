@@ -27,6 +27,15 @@ Rys::Feature.add('issue.show.sidebar')
 #     `-- issue.show.sidebar
 ```
 
+You can set default feature state via:
+
+```ruby
+Rys::Feature.add('issue.show.sidebar', default_db_status: true)
+# issue.show is default activated
+Rys::Feature.add('issue.show.sidebar', default_db_status: false)
+# issue.show is default deactivated
+```
+
 You can check feature state via:
 
 ```ruby
