@@ -5,8 +5,7 @@ Rys basic
 - [Generators](/easysoftware/rys/wiki/Generators)
 
 Dependencies
-- [Introduction](/easysoftware/rys/wiki/Bundler)
-- [Builder](/easysoftware/rys/wiki/Bundler-builder)
+- [Builder](/easysoftware/rys/wiki/Builder)
 
 Tests
 - [Introduction](/easysoftware/rys/wiki/Ryspec)
